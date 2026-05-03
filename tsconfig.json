@@ -1,0 +1,3 @@
+{
+  "extends": "@Game-Backlog-Tracker/config/tsconfig.base.json"
+}

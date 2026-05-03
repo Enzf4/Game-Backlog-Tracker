@@ -1,0 +1,29 @@
+{
+  "name": "Game-Backlog-Tracker",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm -r dev",
+    "build": "pnpm -r build",
+    "check-types": "pnpm -r --if-present check-types",
+    "dev:native": "pnpm --filter native dev",
+    "dev:web": "pnpm --filter web dev",
+    "check": "biome check --write ."
+  },
+  "dependencies": {
+    "@Game-Backlog-Tracker/env": "workspace:*",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@Game-Backlog-Tracker/config": "workspace:*",
+    "@biomejs/biome": "^2.4.13",
+    "typescript": "^6.0.3",
+    "vercel": "^52.0.0"
+  },
+  "packageManager": "pnpm@10.18.1"
+}
